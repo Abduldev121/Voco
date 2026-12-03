@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c4838">
+  <title>VOCO Rooftop | Header</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="VOCO Rooftop home">
+        <img src="assest/logo.png" alt="VOCO Rooftop">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#our-story">Our Story</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <a class="header-cta" href="#location" aria-label="Find Us">
+        <span class="header-cta__label" aria-hidden="true">Find Us</span>
+        <span class="header-cta__arrow" aria-hidden="true">
+          <svg class="header-cta__arrow-icon header-cta__arrow-icon--out" viewBox="0 0 24 24" fill="none">
+            <path d="M7 17L17 7M17 7H7M17 7V17" />
+          </svg>
+          <svg class="header-cta__arrow-icon header-cta__arrow-icon--in" viewBox="0 0 24 24" fill="none">
+            <path d="M7 17L17 7M17 7H7M17 7V17" />
+          </svg>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="menu-scrim" data-menu-close></div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+      <div class="mobile-menu-top">
+        <span class="menu-label">Explore</span>
+        <button class="menu-close" type="button" aria-label="Close navigation menu" data-menu-close>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-menu-links">
+        <a href="#home"><span>01</span>Home</a>
+        <a href="#menu"><span>02</span>Menu</a>
+        <a href="#our-story"><span>04</span>Our Story</a>
+        <a href="#location"><span>08</span>Location</a>
+      </div>
+      <p class="mobile-menu-note">A rooftop experience above the ordinary.</p>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Restaurant video hero">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-label="Restaurant video">
+        <source src="assest/burger.mp4" type="video/mp4">
+      </video>
+      <img class="hero-logo" src="assest/logo_removed.png" alt="VOCO Rooftop">
+    </section>
+
+    <section class="about" id="our-story" aria-labelledby="about-title">
+      <div class="about-inner">
+        <header class="about-heading">
+          <p class="about-eyebrow">Our Story</p>
+          <h1 id="about-title" class="about-title">
+            <span>About</span>
+            <span>VOCO</span>
+          </h1>
+        </header>
+
+        <div class="about-copy">
+          <p class="about-lead">
+            At VOCO, we believe great food is about more than just taste.
+            It is about bringing people together and creating moments worth remembering.
+          </p>
+          <p>
+            We are a casual fine-dining restaurant offering a mix of eclectic flavours,
+            carefully prepared dishes, and warm hospitality.
+          </p>
+          <p>
+            Our goal is to create a welcoming space where guests can relax, enjoy delicious
+            food, and feel at home. From the quality of our dishes to the atmosphere around
+            you, every detail is focused on making your visit special.
+          </p>
+        </div>
+
+        <div class="about-mark" aria-hidden="true">
+          <span></span>
+          <span>V</span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="tasting" id="menu" aria-labelledby="tasting-title">
+      <div class="tasting-inner">
+        <header class="tasting-heading">
+          <p class="tasting-kicker"><span></span>The Tasting<span></span></p>
+          <h2 id="tasting-title">
+            Signature Plates,<br>
+            <em>in Season</em>
+          </h2>
+          <p class="tasting-intro">
+            A short ledger from our current menu - from the overture to the finale.
+            Prices in PKR.
+          </p>
+        </header>
+
+        <div class="tasting-grid">
+          <article class="tasting-card">
+            <img src="assest/img-1.jpeg" alt="Grilled chicken served with vegetables and creamy sauce" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Baked Stuffed Chicken Signature</h3>
+              <p class="tasting-card__price">Rs. 1,890</p>
+              <p class="tasting-card__description">Char-grilled chicken, garden vegetables, and a silky house sauce.</p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+
+          <article class="tasting-card">
+            <img src="assest/img-2.jpeg" alt="A warm bowl of house soup" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>19-B Soup Signature</h3>
+              <p class="tasting-card__price">Rs. 790</p>
+              <p class="tasting-card__description">A comforting seasonal broth with tender bites and fresh herbs.</p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+
+          <article class="tasting-card">
+            <img src="assest/img-3.jpeg" alt="Creamy chicken served with golden fries" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Grilled Fish with Herb Sauce Signature</h3>
+              <p class="tasting-card__price">Rs. 2,150</p>
+              <p class="tasting-card__description">Tender fish fillet with a fragrant herb-based sauce and crispy fries.
+              </p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+
+          <article class="tasting-card">
+            <img src="assest/img-4.jpeg" alt="Toasted club sandwiches with fries and dip" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>American Club Sandwich Signature</h3>
+              <p class="tasting-card__price">Rs. 1,490</p>
+              <p class="tasting-card__description">Toasted layers, garden crunch, and our signature pink sauce.</p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+
+          <article class="tasting-card">
+            <img src="assest/img-5.jpeg" alt="Glazed prawns finished with herbs and sesame" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Dynamite Prawns Signature</h3>
+              <p class="tasting-card__price">Rs. 2,390</p>
+              <p class="tasting-card__description">Juicy prawns with a glossy sweet-heat glaze and garden herbs.</p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+
+          <article class="tasting-card">
+            <img src="assest/img-6.jpeg" alt="Fresh chicken salad with croutons and greens" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Smoked Chicken Salad Signature</h3>
+              <p class="tasting-card__price">Rs. 1,650</p>
+              <p class="tasting-card__description">Crisp greens, grilled chicken, ripe tomatoes, and golden croutons.
+              </p>
+              <button class="tasting-card__order" type="button">Order Now</button>
+            </div>
+          </article>
+        </div>
+
+        <a class="header-cta tasting-cta"
+          href="https://www.google.com/maps/place/VOCO+Rooftop/@31.5225486,74.3467369,17z/data=!4m17!1m9!3m8!1s0x391904f907fdcff7:0xbeb5b43b247b270c!2sVOCO+Rooftop!8m2!3d31.5225486!4d74.3493118!9m1!1b1!16s%2Fg%2F11ckv9tk6_!3m6!1s0x391904f907fdcff7:0xbeb5b43b247b270c!8m2!3d31.5225486!4d74.3493118!10e9!16s%2Fg%2F11ckv9tk6_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank" rel="noopener noreferrer" aria-label="Visit VOCO Rooftop on Google Maps">
+          <span class="header-cta__label" aria-hidden="true">View Menu</span>
+          <span class="header-cta__arrow" aria-hidden="true">
+            <svg class="header-cta__arrow-icon header-cta__arrow-icon--out" viewBox="0 0 24 24" fill="none">
+              <path d="M7 17L17 7M17 7H7M17 7V17" />
+            </svg>
+            <svg class="header-cta__arrow-icon header-cta__arrow-icon--in" viewBox="0 0 24 24" fill="none">
+              <path d="M7 17L17 7M17 7H7M17 7V17" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="restaurant-statement" aria-labelledby="statement-title">
+      <div class="restaurant-statement__overlay"></div>
+      <div class="restaurant-statement__content">
+        <h2 id="statement-title">
+          Continental fine dining in Lahore -
+          <em>premium plates, unhurried evenings, and a room you don't want to leave.</em>
+        </h2>
+        <p>VOCO ROOFTOP · LAHORE</p>
+      </div>
+    </section>
+
+    <section class="kitchen" aria-labelledby="kitchen-title">
+      <div class="kitchen-inner">
+        <div class="kitchen-copy">
+          <p class="kitchen-eyebrow">The Kitchen</p>
+          <h2 id="kitchen-title">Chef-crafted,<br><em>never fussy.</em></h2>
+          <p class="kitchen-description">
+            Seasonal plates with global technique - continental comfort, grill, pasta
+            and an in-house patisserie plated like jewellery.
+          </p>
+          <a class="header-cta kitchen-cta"
+            href="https://www.google.com/maps/place/VOCO+Rooftop/@31.5225486,74.3467369,17z/data=!4m17!1m9!3m8!1s0x391904f907fdcff7:0xbeb5b43b247b270c!2sVOCO+Rooftop!8m2!3d31.5225486!4d74.3493118!9m1!1b1!16s%2Fg%2F11ckv9tk6_!3m6!1s0x391904f907fdcff7:0xbeb5b43b247b270c!8m2!3d31.5225486!4d74.3493118!10e9!16s%2Fg%2F11ckv9tk6_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" rel="noopener noreferrer" aria-label="Plan your visit to VOCO Rooftop">
+            <span class="header-cta__label" aria-hidden="true">Plan Your Visit</span>
+            <span class="header-cta__arrow" aria-hidden="true">
+              <svg class="header-cta__arrow-icon header-cta__arrow-icon--out" viewBox="0 0 24 24" fill="none">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+              <svg class="header-cta__arrow-icon header-cta__arrow-icon--in" viewBox="0 0 24 24" fill="none">
+                <path d="M7 17L17 7M17 7H7M17 7V17" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="kitchen-gallery" aria-label="VOCO dining room and cuisine">
+          <img src="assest/Kitchen-1.png" alt="Warmly lit fine-dining restaurant interior" loading="lazy">
+          <img src="assest/Kitchen-2.png" alt="A chef-prepared dish plated for dinner" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="stay" aria-labelledby="stay-title">
+      <div class="stay-inner">
+        <p class="stay-eyebrow">Stay a while</p>
+        <h2 id="stay-title">A restaurant that<br>reads like an <em>evening</em></h2>
+        <p class="stay-description">
+          Whether you are joining us for a relaxed dinner or making a night of it,
+          VOCO brings together thoughtful plates, warm hospitality, and an atmosphere
+          made for lingering.
+        </p>
+        <ul class="stay-highlights" aria-label="The VOCO experience">
+          <li>Thoughtful plates</li>
+          <li>Warm hospitality</li>
+          <li>Rooftop dining</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="reservations" id="location" aria-labelledby="reservations-title">
+      <header class="reservations-heading">
+        <p><span></span>Reservations<span></span></p>
+        <h2 id="reservations-title">Hold a <em>table</em></h2>
+      </header>
+
+      <div class="reservation-card">
+        <h3>VOCO</h3>
+        <p class="reservation-card__subtitle">Rooftop dining · Lahore</p>
+
+        <dl class="reservation-details">
+          <div>
+            <dt>Location</dt>
+            <dd>VOCO Rooftop</dd>
+          </div>
+          <div>
+            <dt>Hours</dt>
+            <dd>View current hours</dd>
+          </div>
+          <div>
+            <dt>Menu</dt>
+            <dd>Seasonal plates &amp; eclectic flavours</dd>
+          </div>
+          <div>
+            <dt>Group bookings</dt>
+            <dd>Contact the restaurant</dd>
+          </div>
+        </dl>
+
+        <a class="reservation-action reservation-action--primary"
+          href="https://www.google.com/maps/place/VOCO+Rooftop/@31.5225486,74.3467369,17z/data=!4m17!1m9!3m8!1s0x391904f907fdcff7:0xbeb5b43b247b270c!2sVOCO+Rooftop!8m2!3d31.5225486!4d74.3493118!9m1!1b1!16s%2Fg%2F11ckv9tk6_!3m6!1s0x391904f907fdcff7:0xbeb5b43b247b270c!8m2!3d31.5225486!4d74.3493118!10e9!16s%2Fg%2F11ckv9tk6_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank" rel="noopener noreferrer">
+          View on Google Maps
+        </a>
+        <a class="reservation-action reservation-action--secondary" href="#menu">Explore the Menu</a>
+        <p class="reservation-card__note">Check the Maps listing for the latest contact and opening details.</p>
+      </div>
+    </section>
+    <section class="occasions" id="occasions" aria-labelledby="occasions-title">
+      <div class="occasions-inner">
+        <header class="tasting-heading occasions-heading">
+          <p class="tasting-kicker"><span></span>Occasions<span></span></p>
+          <h2 id="occasions-title">
+            Built for every kind<br>
+            of <em>evening</em>
+          </h2>
+          <p class="tasting-intro">The right setting for the moments you want to make memorable.</p>
+        </header>
+
+        <div class="occasions-grid">
+          <article class="tasting-card occasion-card">
+            <img src="assest/Kitchen-1.png" alt="An elegant dinner setting prepared for a special occasion"
+              loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Milestones &amp; Birthdays</h3>
+              <p class="tasting-card__price">A reason to gather</p>
+              <p class="tasting-card__description">
+                Make the candles, the good food, and the people around the table part of the memory.
+              </p>
+              <a class="tasting-card__order" href="#reservations-title">Plan your evening</a>
+            </div>
+          </article>
+
+          <article class="tasting-card occasion-card">
+            <img src="assest/Kitchen-2.png" alt="A carefully plated dish for an intimate dinner" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Intimate Dinners</h3>
+              <p class="tasting-card__price">A little more personal</p>
+              <p class="tasting-card__description">
+                Slow down over thoughtful plates and warm hospitality in a relaxed rooftop setting.
+              </p>
+              <a class="tasting-card__order" href="#reservations-title">Plan your evening</a>
+            </div>
+          </article>
+
+          <article class="tasting-card occasion-card">
+            <img src="assest/img-4.jpeg" alt="A generous meal to share with friends and family" loading="lazy">
+            <div class="tasting-card__shade"></div>
+            <div class="tasting-card__content">
+              <h3>Gather Around</h3>
+              <p class="tasting-card__price">Good company, great plates</p>
+              <p class="tasting-card__description">
+                Bring your favourite people together for an easygoing evening worth lingering over.
+              </p>
+              <a class="tasting-card__order" href="#reservations-title">Plan your evening</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <a class="site-footer__wordmark" href="#home" aria-label="VOCO Rooftop home">VOCO</a>
+          <p class="site-footer__tagline">Rooftop dining · Lahore</p>
+          <p class="site-footer__description">
+            Thoughtful plates, eclectic flavours, and warm hospitality, made for evenings worth remembering.
+          </p>
+        </div>
+
+        <nav class="site-footer__column" aria-label="Footer main navigation">
+          <h2>Explore</h2>
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#our-story">Our Story</a>
+          <a href="#location">Location</a>
+        </nav>
+
+        <nav class="site-footer__column" aria-label="Footer visit links">
+          <h2>Visit</h2>
+          <a href="https://www.google.com/maps/place/VOCO+Rooftop/@31.5225486,74.3467369,17z/data=!4m17!1m9!3m8!1s0x391904f907fdcff7:0xbeb5b43b247b270c!2sVOCO+Rooftop!8m2!3d31.5225486!4d74.3493118!9m1!1b1!16s%2Fg%2F11ckv9tk6_!3m6!1s0x391904f907fdcff7:0xbeb5b43b247b270c!8m2!3d31.5225486!4d74.3493118!10e9!16s%2Fg%2F11ckv9tk6_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" rel="noopener noreferrer">Find us on Google Maps</a>
+        </nav>
+
+        <div class="site-footer__column">
+          <h2>Contact</h2>
+          <p>For current contact details and opening hours, visit our Google listing.</p>
+          <a href="https://www.google.com/maps/place/VOCO+Rooftop/@31.5225486,74.3467369,17z/data=!4m17!1m9!3m8!1s0x391904f907fdcff7:0xbeb5b43b247b270c!2sVOCO+Rooftop!8m2!3d31.5225486!4d74.3493118!9m1!1b1!16s%2Fg%2F11ckv9tk6_!3m6!1s0x391904f907fdcff7:0xbeb5b43b247b270c!8m2!3d31.5225486!4d74.3493118!10e9!16s%2Fg%2F11ckv9tk6_?entry=ttu&amp;g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" rel="noopener noreferrer">View listing</a>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 VOCO Rooftop</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
